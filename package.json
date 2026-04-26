@@ -1,0 +1,10 @@
+{
+  "name": "investment-collection-app",
+  "version": "1.0.0",
+  "description": "Investment collection via mock BankID",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel -r run dev"
+  },
+  "devDependencies": {}
+}
